@@ -1,0 +1,24 @@
+Put your Xbox disc image into this folder:
+
+    Suffering, The (USA).iso
+
+Folder on the phone (internal storage root):
+    /storage/emulated/0/thesuffering/
+    (also shown as /sdcard/thesuffering/)
+
+Copy this whole "thesuffering" folder to the phone's internal storage root, then put the ISO inside.
+The app scans this folder (and one level of subfolders) automatically. The ISO is NOT included in the repository or releases.
+Game: The Suffering (USA, Xbox). default.xbe SHA-1: 55c902f622047484bc6c7ea4b1b1d714da2096fc
+
+
+Положите сюда образ диска Xbox:
+
+    Suffering, The (USA).iso
+
+Папка на телефоне (корень внутренней памяти):
+    /storage/emulated/0/thesuffering/
+    (он же /sdcard/thesuffering/)
+
+Скопируйте всю папку "thesuffering" в корень внутренней памяти телефона и положите внутрь ISO.
+Приложение само ищет .iso в этой папке (и на один уровень вглубь). ISO не входит в репозиторий и релизы.
+Игра: The Suffering (USA, Xbox). SHA-1 файла default.xbe: 55c902f622047484bc6c7ea4b1b1d714da2096fc
