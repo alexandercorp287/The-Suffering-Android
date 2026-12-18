@@ -25,8 +25,8 @@ Game: The Suffering (USA, Xbox). default.xbe SHA-1: 55c902f622047484bc6c7ea4b1b1
 
 Download the USA Xbox ISO (~6.3 GB):
 https://archive.org/download/TheSufferingPrisonIsHell-LivBs/Xbox/The%20Suffering%20%28USA%29%20%5BXbox%20ISO%5D.zip
-(archive MD5: c6226d53fb15fb040a1c9f2018ab05fb; the Germany version is not compatible with this USA build)
+(archive MD5: c6226d53fb15fb040a1c9f2018ab05fb)
 
 Скачать USA-образ Xbox (~6,3 ГБ):
 https://archive.org/download/TheSufferingPrisonIsHell-LivBs/Xbox/The%20Suffering%20%28USA%29%20%5BXbox%20ISO%5D.zip
-(MD5 архива: c6226d53fb15fb040a1c9f2018ab05fb; немецкая версия с этой USA-сборкой несовместима)
+(MD5 архива: c6226d53fb15fb040a1c9f2018ab05fb)

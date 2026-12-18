@@ -27,13 +27,11 @@ Both builds run the same game and the same original English Xbox audio/video; on
 
 ### Where to get the disc image
 
-The port is built from the **USA** Xbox version (`default.xbe` SHA-1 `55c902f622047484bc6c7ea4b1b1d714da2096fc`). The ISO is not stored in this repository, but it can be downloaded from the Internet Archive item "The Suffering (Multi Lang) [PC, PS2, Xbox]":
+The port is built from the **USA** Xbox version (`default.xbe` SHA-1 `55c902f622047484bc6c7ea4b1b1d714da2096fc`). The ISO is not stored in this repository; download it from the Internet Archive:
 
-- ✅ **The Suffering (USA) [Xbox ISO].zip** — required for this build (~6.3 GB):
-  https://archive.org/download/TheSufferingPrisonIsHell-LivBs/Xbox/The%20Suffering%20%28USA%29%20%5BXbox%20ISO%5D.zip  
+- **The Suffering (USA) [Xbox ISO].zip** (~6.3 GB):
+  https://archive.org/download/TheSufferingPrisonIsHell-LivBs/Xbox/The%20Suffering%20%28USA%29%20%5BXbox%20ISO%5D.zip
   MD5 of the ZIP: `c6226d53fb15fb040a1c9f2018ab05fb`
-- The Suffering (Germany) [Xbox ISO].zip — German release, **not recommended** (this port checks the USA `default.xbe`; the German/other regional XBE may fail to boot):
-  https://archive.org/download/TheSufferingPrisonIsHell-LivBs/Xbox/The%20Suffering%20%28Germany%29%20%5BXbox%20ISO%5D.zip
 
 Unzip the archive and put the `.iso` file into the `thesuffering` folder as described below.
 
@@ -126,13 +124,11 @@ Unzip the archive and put the `.iso` file into the `thesuffering` folder as desc
 
 ### Где взять ISO
 
-Порт собран на основе **USA**-версии Xbox (`default.xbe` SHA-1 `55c902f622047484bc6c7ea4b1b1d714da2096fc`). Сам ISO в репозитории не хранится, но его можно скачать с Internet Archive из раздачи «The Suffering (Multi Lang) [PC, PS2, Xbox]»:
+Порт собран на основе **USA**-версии Xbox (`default.xbe` SHA-1 `55c902f622047484bc6c7ea4b1b1d714da2096fc`). Сам ISO в репозитории не хранится — скачайте его с Internet Archive:
 
-- ✅ **The Suffering (USA) [Xbox ISO].zip** — нужна для этой сборки (~6,3 ГБ):
-  https://archive.org/download/TheSufferingPrisonIsHell-LivBs/Xbox/The%20Suffering%20%28USA%29%20%5BXbox%20ISO%5D.zip  
+- **The Suffering (USA) [Xbox ISO].zip** (~6,3 ГБ):
+  https://archive.org/download/TheSufferingPrisonIsHell-LivBs/Xbox/The%20Suffering%20%28USA%29%20%5BXbox%20ISO%5D.zip
   MD5 архива ZIP: `c6226d53fb15fb040a1c9f2018ab05fb`
-- The Suffering (Germany) [Xbox ISO].zip — немецкая версия, **не рекомендуется** (порт проверяет `default.xbe` USA-версии; немецкий/другой региональный XBE может не запуститься):
-  https://archive.org/download/TheSufferingPrisonIsHell-LivBs/Xbox/The%20Suffering%20%28Germany%29%20%5BXbox%20ISO%5D.zip
 
 Распакуйте архив и положите файл `.iso` в папку `thesuffering`, как описано ниже.
 
