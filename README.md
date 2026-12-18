@@ -2,6 +2,12 @@
 
 Unofficial Android **arm64** port of *The Suffering* (Xbox, 2004, USA). The source code is **not published yet** — this repository contains releases and installation instructions only; development is ongoing.
 
+## Video overview / Видео-обзор
+
+[![The Suffering Android — video overview](https://img.youtube.com/vi/90tG1u91QdY/hqdefault.jpg)](https://www.youtube.com/watch?v=90tG1u91QdY&t=229s)
+
+▶ [Watch on YouTube / Смотреть на YouTube](https://www.youtube.com/watch?v=90tG1u91QdY&t=229s)
+
 ---
 
 ## English
