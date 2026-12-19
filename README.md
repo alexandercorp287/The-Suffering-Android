@@ -1,6 +1,6 @@
 # The Suffering — Android (Xbox static recompilation)
 
-Unofficial Android **arm64** port of *The Suffering* (Xbox, 2004, USA). The source code is **not published yet** — this repository contains releases and installation instructions only; development is ongoing.
+Unofficial Android **arm64** port of *The Suffering* (Xbox, 2004, USA). **Source code is published in this repository.** The main code is based on [Anthonyp85/TheSuffering-Recomp](https://github.com/Anthonyp85/TheSuffering-Recomp) and was adapted for Android by [alexandercorp287](https://github.com/alexandercorp287). No game ISO, Xbox executable or generated game code is included.
 
 ## Video overview / Видео-обзор
 
@@ -12,14 +12,20 @@ Unofficial Android **arm64** port of *The Suffering* (Xbox, 2004, USA). The sour
 
 ## English
 
+### What's new in 1.6.4
+
+- **Soft aim assist (`AIM` button, on by default):** triggers only when you press **FIRE / RT** (with a short follow-through window after a quick tap), quickly snaps the camera to a hostile enemy near the crosshair and tracks it. Targets are filtered by aim cone, range and floor height; vertical aim direction is fixed.
+- **Brightness control (`BRIGHT` button):** cycles host gamma boost **100% / 130% / 160% / 195% / 235%**, saved on the device.
+- **Source code published** with build instructions and credits; RU/EN interfaces, full-screen aspect stretch, touch menus and the button layout editor are included.
+
 ### Download
 
 Open the **[Releases](../../releases)** page and download one of the APKs:
 
 | Build | Description |
 |---|---|
-| `TheSuffering-Android-1.6.3-EN.apk` | English interface (launcher, on-screen buttons, layout editor) |
-| `TheSuffering-Android-1.6.3-RU.apk` | Русский интерфейс (лаунчер, экранные кнопки, редактор раскладки) |
+| `TheSuffering-Android-1.6.4-EN.apk` | English interface (launcher, on-screen buttons, layout editor, aim assist, brightness) |
+| `TheSuffering-Android-1.6.4-RU.apk` | Русский интерфейс (лаунчер, экранные кнопки, редактор раскладки, автоаим, яркость) |
 
 Both builds run the same game and the same original English Xbox audio/video; only the app's own interface language differs. Pick the one you prefer.
 
@@ -84,6 +90,8 @@ Unzip the archive and put the `.iso` file into the `thesuffering` folder as desc
   | **TYPE** | D-Pad Up | Next inventory category (weapons, throwables, etc.) |
   | **FLASH** | R3 | Flashlight toggle |
   | **MENU** | Start | Pause / exit to menu |
+  | **AIM** | toggle | Soft aim assist on/off (on by default; active while FIRE/RT is pressed) |
+  | **BRIGHT** | toggle | Game brightness gamma: 100% / 130% / 160% / 195% / 235% |
 
 - **Menus:** the gamepad is hidden while you are in menus; touching the screen works as a mouse pointer/click to select menu items. The **◄ Back** button in the top-left corner sends Back/Cancel (and skips opening logos). It returns automatically to the in-game pad once 3D gameplay is active.
 - **Physical gamepad:** connect a Bluetooth or USB controller; it works together with (or instead of) the touch controls.
@@ -97,6 +105,13 @@ Unzip the archive and put the `.iso` file into the `thesuffering` folder as desc
 - Press **DONE** to save and close, or **RESET** to restore the default layout.
 - The layout is saved automatically on the device (per-app storage) and survives restarts. The editor overlays live gameplay, so close it when you are done.
 
+### Source code & credits
+
+- **Base project (original static recompilation):** [Anthonyp85/TheSuffering-Recomp](https://github.com/Anthonyp85/TheSuffering-Recomp) — Xbox to native Windows (D3D12) and Linux/Steam Deck (Vulkan + SDL3). Many thanks to its author.
+- **Android arm64 port and adaptation:** [alexandercorp287](https://github.com/alexandercorp287) — Android Vulkan runtime, SDL3 shell, touch controls with layout editor, mouse-like touch menus, soft aim assist, brightness gamma control, RU/EN launcher and build scripts.
+- **Build instructions and source layout:** [BUILD_ANDROID.md](BUILD_ANDROID.md).
+- The repository contains the port's own source code and **no game data**: no ISO, no `default.xbe` and no generated game translation units (`generated/`). Generate the game code locally from your own USA Xbox disc using the upstream recompiler.
+
 ### Notes & troubleshooting
 
 - **"ISO not found":** make sure the file is in `/storage/emulated/0/thesuffering/`, the permission *All files access* is granted, and the image is the **USA** Xbox version; otherwise pick it with **CHOOSE ISO**.
@@ -109,14 +124,20 @@ Unzip the archive and put the `.iso` file into the `thesuffering` folder as desc
 
 ## Русский
 
+### Что нового в 1.6.4
+
+- **Мягкий автоаим (кнопка «АИМ», включён по умолчанию):** срабатывает только при нажатии **ОГОНЬ / RT** (с коротким доводом после быстрого тапа), быстро доворачивает камеру на ближайшего врага у прицела и сопровождает его. Цели фильтруются по конусу, дальности и этажу; исправлено направление вертикальной доводки.
+- **Регулировка яркости (кнопка «ЯРК»):** переключает гамма-усиление **100% / 130% / 160% / 195% / 235%**, выбор сохраняется на устройстве.
+- **Исходный код опубликован** вместе с инструкцией по сборке и указанием авторства; также входят RU/EN интерфейс, растяжение на весь экран, сенсорные меню и редактор раскладки кнопок.
+
 ### Скачать
 
 Откройте раздел **[Releases](../../releases)** и скачайте один из APK:
 
 | Сборка | Описание |
 |---|---|
-| `TheSuffering-Android-1.6.3-RU.apk` | Русский интерфейс (лаунчер, экранные кнопки, редактор раскладки) |
-| `TheSuffering-Android-1.6.3-EN.apk` | English interface (лаунчер, кнопки и редактор на английском) |
+| `TheSuffering-Android-1.6.4-RU.apk` | Русский интерфейс (лаунчер, экранные кнопки, редактор раскладки, автоаим, яркость) |
+| `TheSuffering-Android-1.6.4-EN.apk` | English interface (лаунчер, кнопки и редактор на английском) |
 
 Обе сборки запускают одну и ту же игру с оригинальными английскими видео и звуком Xbox; отличается только язык интерфейса самого приложения. Выбирайте удобный вариант.
 
@@ -181,6 +202,8 @@ Unzip the archive and put the `.iso` file into the `thesuffering` folder as desc
   | **ТИП** | D-Pad вверх | Следующая категория инвентаря (оружие, гранаты и т.д.) |
   | **ФОНАРЬ** | R3 | Вкл/выкл фонарь |
   | **МЕНЮ** | Start | Пауза / выход в меню |
+  | **АИМ** | переключатель | Мягкий автоаим вкл/выкл (включён по умолчанию; работает при нажатии ОГОНЬ/RT) |
+  | **ЯРК** | переключатель | Яркость игры: 100% / 130% / 160% / 195% / 235% |
 
 - **Меню:** в меню игровой пад скрыт; касание экрана работает как курсор/клик мыши для выбора пунктов. Кнопка **«◄ Назад»** слева сверху отправляет «назад/отмена» (и пропускает вступительные логотипы). Когда начинается активный 3D-геймплей, пад появляется снова.
 - **Физический геймпад:** Bluetooth/USB-контроллер работает вместе с сенсорным управлением (или вместо него).
@@ -193,6 +216,13 @@ Unzip the archive and put the `.iso` file into the `thesuffering` folder as desc
 - Кнопки **− / +** меняют размер точнее.
 - **ГОТОВО** — сохранить и закрыть, **СБРОС** — вернуть раскладку по умолчанию.
 - Раскладка сохраняется автоматически в памяти приложения и остаётся после перезапуска. Редактор рисуется поверх идущей игры — закрывайте его, когда закончили.
+
+### Исходный код и авторство
+
+- **Основной проект (статическая рекомпиляция Xbox):** [Anthonyp85/TheSuffering-Recomp](https://github.com/Anthonyp85/TheSuffering-Recomp) — Xbox → Windows (D3D12) и Linux/Steam Deck (Vulkan + SDL3). Большое спасибо автору.
+- **Порт и адаптация под Android arm64:** [alexandercorp287](https://github.com/alexandercorp287) — Android Vulkan-рантайм, SDL3-оболочка, сенсорное управление с редактором раскладки, меню с сенсором как мышью, мягкий автоаим, регулировка яркости, RU/EN интерфейс и скрипты сборки.
+- **Инструкция по сборке и структура исходников:** [BUILD_ANDROID.md](BUILD_ANDROID.md).
+- В репозитории лежит только собственный код порта и **нет игровых данных**: ISO, `default.xbe` и сгенерированного кода игры (`generated/`). Код игры генерируется локально из вашего собственного диска Xbox USA с помощью рекомпилятора из основного проекта.
 
 ### Примечания и проблемы
 
