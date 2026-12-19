@@ -2,6 +2,8 @@
 
 Unofficial Android **arm64** port of *The Suffering* (Xbox, 2004, USA). **Source code is published in this repository.** The main code is based on [Anthonyp85/TheSuffering-Recomp](https://github.com/Anthonyp85/TheSuffering-Recomp) and was adapted for Android by [alexandercorp287](https://github.com/alexandercorp287). No game ISO, Xbox executable or generated game code is included.
 
+> **See also / См. также:** the second part is also ported to Android — **[The Suffering: Ties That Bind — Android](https://github.com/alexandercorp287/The-Suffering2-Android)**.
+
 ## Video overview / Видео-обзор
 
 [![The Suffering Android — video overview](https://img.youtube.com/vi/90tG1u91QdY/hqdefault.jpg)](https://www.youtube.com/watch?v=90tG1u91QdY&t=229s)
@@ -123,6 +125,8 @@ Unzip the archive and put the `.iso` file into the `thesuffering` folder as desc
 ---
 
 ## Русский
+
+> **Вторая часть также портирована на Android:** [The Suffering: Ties That Bind — Android](https://github.com/alexandercorp287/The-Suffering2-Android).
 
 ### Что нового в 1.6.4
 
